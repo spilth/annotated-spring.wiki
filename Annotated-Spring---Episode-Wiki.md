@@ -1,6 +1,4 @@
-# Annotated Spring - Episode Wiki
-
-This Wiki is for documenting future episode of Annotated Spring.
+This Wiki is for working on future episode of Annotated Spring.
 
 ## Screencast Goals
 
