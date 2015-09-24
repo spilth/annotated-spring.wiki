@@ -1,0 +1,7 @@
+- Sorting by title
+- Extracting a form partial
+- Using PUT for updates
+- Switching to MySQL
+- import.sql for pre-loading data
+- Storing HTML when creating/updating
+- Pagination
