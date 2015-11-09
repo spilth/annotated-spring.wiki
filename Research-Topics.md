@@ -1,0 +1,6 @@
+- Creating your own Starter (outlined in Spring Boot 1.3 docs)
+- Custom Model Validation (David Edwards)
+- Search with ElasticSearch
+- Search with Solr
+- Supporting SEO Friendly URLs
+- Spring Security OAuth
